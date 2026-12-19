@@ -1,8 +1,8 @@
-# grandma19 cloud plumber explanation
+# groupchat19 screenshot peace treaty
 import os
 TEXT = (
-    "Grandma, I'm a cloud plumber: I unclog companies' invisible filing "
-    "cabinets before their secrets flood the whole office."
+    "Pause: screenshots exist, grandma just joined this chat, "
+    "and the loser still owes everyone bubble tea."
 )
 os.makedirs("/output", exist_ok=True)
 open("/output/entry.txt", "w").write(TEXT)
